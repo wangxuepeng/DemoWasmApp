@@ -1,0 +1,4 @@
+/Users/mkw/Downloads/DemoWasmApp/bin/Release/net10.0/publish/wwwroot/index.html
+/Users/mkw/Downloads/DemoWasmApp/bin/Release/net10.0/publish/DemoWasmApp.runtimeconfig.json
+/Users/mkw/Downloads/DemoWasmApp/bin/Release/net10.0/publish/dotnet.js
+/Users/mkw/Downloads/DemoWasmApp/bin/Release/net10.0/publish/web.config
